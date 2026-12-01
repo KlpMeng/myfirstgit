@@ -1,0 +1,9 @@
+{
+  "base_url": "https://www.yixiaoer.cn/api",
+  "authorization": "请填写蚁小二 Authorization（后台 apiKey 或登录 token）",
+  "cookie": "请填写网页登录 Cookie，与 authorization 二选一",
+  "platform": "小红书",
+  "interval_minutes": 10,
+  "page_size": 50,
+  "output": "xiaohongshu_notes.xlsx"
+}
